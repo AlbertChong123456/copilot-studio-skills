@@ -1,5 +1,7 @@
 # Copilot Studio skills for Claude Code
 
+> **Status: early preview (v0.1.0), still in testing.** The skill is built from Microsoft's documentation but hasn't been fully tested against live Copilot Studio agents yet. Try it in a dev environment first, and please open an issue if something doesn't match the product.
+
 A Claude Code plugin that helps you build Microsoft Copilot Studio agents as code. Clone an
 agent to local files, let Claude edit its instructions, topics and tools, review the diff,
 then push it back to Copilot Studio.
