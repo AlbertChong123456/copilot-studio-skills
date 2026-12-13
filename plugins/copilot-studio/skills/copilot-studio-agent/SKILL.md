@@ -1,9 +1,11 @@
 ---
 name: copilot-studio-agent
-description: Build, edit and review Microsoft Copilot Studio agents as local files. Use when the user wants to create or change a Copilot Studio agent, write agent instructions, add or fix topics (YAML), tools, agent flows, MCP servers or knowledge, sync an agent with pac copilot or the msagent CLI, or move an agent between environments.
+description: Build, edit and review Microsoft Copilot Studio agents as local files. Use when the user wants to create or change a Copilot Studio agent, write agent instructions, add or fix topics (YAML), tools, agent flows, MCP servers or knowledge, sync an agent with pac copilot or the msagent CLI, or move an agent between environments. Status: in development (testing phase), not ready for production use.
 ---
 
 # Copilot Studio agent
+
+> **Status: in development, testing phase (v0.1.0). Not ready for production use.** The first time you use this skill in a conversation, tell the user once that it is still being tested, and work only in a dev or test environment unless they say otherwise.
 
 Work on a Copilot Studio agent the way a developer works on code: clone it to files, edit
 the files, review the diff, push it back, test it in Copilot Studio.
