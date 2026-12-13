@@ -1,0 +1,12 @@
+{
+  "name": "copilot-studio-skills",
+  "owner": { "name": "Albert Chong" },
+  "plugins": [
+    {
+      "name": "copilot-studio",
+      "source": "./plugins/copilot-studio",
+      "description": "Build, edit and review Microsoft Copilot Studio agents as local files.",
+      "version": "0.1.0"
+    }
+  ]
+}
