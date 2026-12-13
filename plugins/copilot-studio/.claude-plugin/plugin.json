@@ -1,0 +1,9 @@
+{
+  "name": "copilot-studio",
+  "description": "Build, edit and review Microsoft Copilot Studio agents as local files: instructions, topics, tools, agent flows, MCP servers, sync and ALM.",
+  "version": "0.1.0",
+  "author": { "name": "Albert Chong" },
+  "homepage": "https://github.com/AlbertChong123456/copilot-studio-skills",
+  "license": "MIT",
+  "keywords": ["copilot-studio", "power-platform", "power-automate", "mcp", "microsoft"]
+}
